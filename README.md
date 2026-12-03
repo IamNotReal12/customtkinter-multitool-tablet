@@ -1,19 +1,8 @@
-# customtkinter-multitool-tablet
-<h1 align="center">📱 Tablet Multitool Interface - CustomTkinter</h1>
+# 📱 Tablet multiherramienta
 
-<p align="center">
-  Simulador de interfaz estilo tablet desarrollado en Python con CustomTkinter, integrando múltiples utilidades funcionales en una sola aplicación visualmente atractiva.
-</p>
+Aplicación en Python y CustomTkinter con forma de tablet que reúne varias utilidades.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/CustomTkinter-00599C?style=for-the-badge&logo=python&logoColor=white" alt="CustomTkinter"/>
-  <img src="https://img.shields.io/badge/QR-Generator-success?style=for-the-badge" alt="QR Code"/>
-</p>
-
----
-
-## ✨ Características Principales
+## Características
 
 - 🌡️ **Conversor de Temperaturas:** Conversiones dinámicas y precisas entre Celsius, Fahrenheit y Kelvin.
 - ⏱️ **Conversor de Tiempo:** Transformación rápida entre segundos, minutos, horas y días.
@@ -21,12 +10,24 @@
 - 🧮 **Generador de Matrices:** Estructura interactiva en cuadrícula basada en entradas dinámicas de filas y columnas.
 - 🕒 **Reloj en Tiempo Real y Diseño de Tablet:** Barra superior simulada con indicador de cámara y hora del sistema en vivo.
 
----
+## Instalación
 
-## 🛠️ Requisitos e Instalación
+```bash
+git clone https://github.com/IamNotReal12/customtkinter-multitool-tablet.git
+cd customtkinter-multitool-tablet
+python -m venv .venv
+# Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+```
 
-1. **Asegúrate de tener Python instalado y las dependencias necesarias:**
-   ```bash
-   pip install customtkinter qrcode pillow
-2.git clone [https://github.com/IamNotReal12/customtkinter-multitool-tablet.git](https://github.com/IamNotReal12/customtkinter-multitool-tablet.git)
-3.python MegaConversor.py
+## Ejecución
+
+```bash
+python MegaCoversor.py
+```
+
+
+
+## Licencia
+
+[MIT](LICENSE)
